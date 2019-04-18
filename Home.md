@@ -8,3 +8,4 @@ Direct download link from GitHub :
 
 [Download GPS to SMS apk from Github](https://github.com/reuniware/Android-GPS-to-SMS/blob/master/GpsToSms.apk)
 
+[Download GPS to SMS apk from Sourceforge](https://sourceforge.net/projects/android-gps-to-sms/files/GpsToSms.apk/download)
